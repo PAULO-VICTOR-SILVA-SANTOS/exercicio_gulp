@@ -1,0 +1,1 @@
+{"version":3,"sources":["main.scss","C:/Users/Windows10/Desktop/EXERC%C3%8DCIO_Gulp/source/styles/variaveis.scss"],"names":[],"mappings":"AAEA;EACI,kBCHU","sourcesContent":["@use 'variaveis';\r\n\r\nbody {\r\n    background-color: variaveis.$corPrincipal;\r\n}","$corPrincipal:rgb(231, 55, 11);"],"file":"../main.css"}
